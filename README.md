@@ -40,7 +40,7 @@
 | 通知推送 | 本地角标提醒 | 实时推送转发 |
 | 激活 | 免激活 | 激活码激活 |
 
-> 免费版（社区版）仓库即将上线，敬请期待。
+> 免费版（社区版）仓库：[unRAID 助手（开源版）](https://github.com/NICHX/unraid-assistant-oss)。
 
 ---
 
@@ -123,5 +123,5 @@ sha256sum -c unraid-assistant-vX.Y.Z.apk.sha256
 ## 相关链接
 
 - 专业版源码与开发：私有仓库（不公开）
-- 免费版（社区版）仓库：即将上线，敬请期待
+- 免费版（社区版）仓库：[unraid-assistant-oss](https://github.com/NICHX/unraid-assistant-oss)
 - 爱发电（支持开发者）：即将上线，敬请期待
