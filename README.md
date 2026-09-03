@@ -1,6 +1,6 @@
-# unRAID 助手（unRAID Assistant）
+# unDash
 
-一款 Android 端 unRAID 服务器管理应用：实时监控系统/存储/Docker/VM 状态，管理容器与虚拟机生命周期，浏览插件与应用市场，并支持容器、VM 的 Web 界面在应用内渲染。
+unDash 是一款 Android 端 unRAID 服务器管理应用：实时监控系统/存储/Docker/VM 状态，管理容器与虚拟机生命周期，浏览插件与应用市场，并支持容器、VM 的 Web 界面在应用内渲染。
 
 > 本仓库为**官方发布渠道**：仅存放正式版安装包（APK）与完整性校验文件（sha256），不含源码。
 > 源码为 Pro 私有仓库，免费版（社区版）仓库地址见下文。
@@ -40,7 +40,7 @@
 | 通知推送 | 本地角标提醒 | 实时推送转发 |
 | 激活 | 免激活 | 激活码激活 |
 
-> 免费版（社区版）仓库：[unRAID 助手（开源版）](https://github.com/NICHX/unraid-assistant-oss)。
+> 免费版（社区版）仓库：[unDash（开源版）](https://github.com/NICHX/unraid-assistant-oss)。
 
 ---
 
@@ -123,5 +123,5 @@ sha256sum -c unraid-assistant-vX.Y.Z.apk.sha256
 ## 相关链接
 
 - 专业版源码与开发：私有仓库（不公开）
-- 免费版（社区版）仓库：[unraid-assistant-oss](https://github.com/NICHX/unraid-assistant-oss)
+- 免费版（社区版）仓库：[unDash（开源版）](https://github.com/NICHX/unraid-assistant-oss)
 - 爱发电（支持开发者）：即将上线，敬请期待
